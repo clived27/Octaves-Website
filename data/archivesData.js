@@ -25,7 +25,7 @@ var ARCHIVES_EVENTS = [
     description: "Welcome performances for the new batch",
     years: [
       { label: "2025", dataKey: "freshers_2025", comingSoon: false },
-      { label: "2026", dataKey: "freshers_2026", comingSoon: true  }
+      { label: "2026", dataKey: "freshers_2026", comingSoon: false }
     ]
   },
   {
@@ -107,7 +107,12 @@ var ARCHIVES_PERFORMANCES = {
   freshers_2026: {
     title: "Freshers",
     subtitle: "2026",
-    performances: []  /* Coming soon — no content yet */
+    performances: [
+      { slotName: "Bolly Slot",       youtubeUrl: "https://www.youtube.com/embed/cC5jrhBHypU" },
+      { slotName: "Classical Slot",   youtubeUrl: "https://www.youtube.com/embed/_SbEtrVQEEo" },
+      { slotName: "English Slot",     youtubeUrl: "https://www.youtube.com/embed/Y-8W1niNPwE" },
+      { slotName: "Rap Performance",  youtubeUrl: "https://www.youtube.com/embed/0gD3-DqNvuM" }
+    ]
   },
 
   cultnite_2025: {
