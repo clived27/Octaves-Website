@@ -8,7 +8,9 @@
     { "name": "Shaurya Dunung", "year": "2nd Year" },
     { "name": "Thrishanth Arunan", "year": "2nd Year" },
     { "name": "Akhilesh Kamble", "year": "2nd Year" },
-    { "name": "Shivansh Dandotiya", "year": "2nd Year" }
+    { "name": "Shivansh Dandotiya", "year": "2nd Year" },
+    { "name": "Vikram Patil", "year": "2nd Year" },
+    { "name": "Akansh Parapalli", "year": "1st Year" }
   ],
   "vocals": [
     { "name": "Suhana Tembhurkar", "year": "4th Year" },
@@ -36,15 +38,24 @@
     { "name": "Adithya Sanju Raj", "year": "2nd Year" },
     { "name": "Aarushi Deoghare", "year": "2nd Year" },
     { "name": "Devyani Landge", "year": "2nd Year" },
-    { "name": "Yashasvi Mishra", "year": "2nd Year" }
+    { "name": "Yashasvi Mishra", "year": "2nd Year" },
+    { "name": "Vivek Mohite", "year": "1st Year" },
+    { "name": "Aayushi Vyas", "year": "1st Year" },
+    { "name": "Ashraf Ramdan", "year": "1st Year" },
+    { "name": "Anadi Sharma", "year": "1st Year" },
+    { "name": "Vidhi Patil", "year": "1st Year" },
+    { "name": "Jenessa Mathews", "year": "1st Year" },
+    { "name": "Malavika SV", "year": "1st Year" }
   ],
   "drums": [
     { "name": "Abhas Chouhan", "year": "4th Year" },
     { "name": "Anang Menon", "year": "3rd Year" },
-    { "name": "Soham Holey", "year": "2nd Year" }
+    { "name": "Soham Holey", "year": "2nd Year" },
+    { "name": "Farlin", "year": "1st Year" }
   ],
   "tabla": [
-    { "name": "Nachiket Deshpande", "year": "2nd Year" }
+    { "name": "Nachiket Deshpande", "year": "2nd Year" },
+    { "name": "Prathamesh Date", "year": "1st Year" }
   ],
   "flute": [
     { "name": "Uday Saikia", "year": "3rd Year" }
@@ -54,19 +65,29 @@
     { "name": "Aum Mankame", "year": "3rd Year" },
     { "name": "Clive Dsilva", "year": "2nd Year" },
     { "name": "Harikrishna Nair", "year": "2nd Year" },
-    { "name": "Anish Khurpadi", "year": "2nd Year" }
-  
+    { "name": "Anish Khurpadi", "year": "2nd Year" },
+    { "name": "Kaashvi Maheshwari", "year": "1st Year" },
+    { "name": "Dhruv Satishkumar", "year": "1st Year" },
+    { "name": "Hitarth Nagar", "year": "1st Year" },
+    { "name": "Shashwat Batish", "year": "1st Year" }
   ],
   "violin": [
     { "name": "Purva Oak", "year": "4th Year" },
-    { "name": "Vedhas Soman", "year": "3rd Year" }
+    { "name": "Vedhas Soman", "year": "3rd Year" },
+    { "name": "Divij Shalukar", "year": "1st Year" }
   ],
   "media": [
-    { "name": "Krish Mukhija", "year": "3rd Year" }
+    { "name": "Krish Mukhija", "year": "3rd Year" },
+    { "name": "Ankit Panigrahi", "year": "1st Year" },
+    { "name": "Konduri Anji", "year": "1st Year" },
+    { "name": "Aditya Raman", "year": "1st Year" }
   ],
   "others": [
     { "name": "Videet Sharma", "year": "3rd Year", "subtitle": "Beatboxing" },
-    { "name": "Shivansh Dandotiya", "year": "2nd Year", "subtitle": "Beatboxing" }
+    { "name": "Shivansh Dandotiya", "year": "2nd Year", "subtitle": "Beatboxing" },
+    { "name": "Shashwat Batish", "year": "1st Year", "subtitle": "Bassist" },
+    { "name": "Krutik Burla", "year": "1st Year", "subtitle": "Rapper" },
+    { "name": "Jay Harley", "year": "1st Year", "subtitle": "Music Producer" }
   ]
 }
 
